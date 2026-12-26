@@ -1,0 +1,71 @@
+:root {
+  --bg: #f5efea;
+  --bg-elev: #fbf8f5;
+  --bg-sunk: #ece3dc;
+  --sand: #cab5a7;
+  --forest: #0f4454;
+  --text: #0b2a34;
+  --text-strong: #06202a;
+  --muted: #5b6e73;
+  --accent: #0f4454;
+  --accent-strong: #0a3443;
+  --accent-contrast: #f5efea;
+  --line: rgba(15, 68, 84, 0.14);
+  --glow: rgba(15, 68, 84, 0.16);
+  --ok: #2f7d62;
+  --warn: #b07a1f;
+  --alert: #b04a3c;
+
+  /* Ink that sits on the two brand blocks. The blocks look the same in both themes. */
+  --on-sand: #0b2a34;
+  --on-forest: #f5efea;
+  /* Secondary text on sunk surfaces needs a step more contrast than --muted. */
+  --muted-sunk: #4b5f65;
+  --line-strong: rgba(15, 68, 84, 0.32);
+
+  --font-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+
+  --fs-display: clamp(3.25rem, 9vw, 8.5rem);
+  --fs-h2: clamp(2.25rem, 5vw, 4.5rem);
+  --fs-h3: clamp(1.5rem, 2.4vw, 2.25rem);
+  --fs-body: 1.0625rem;
+  --fs-small: 0.875rem;
+  --fs-mono: 0.75rem;
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast: 220ms;
+  --dur-base: 600ms;
+  --dur-slow: 1100ms;
+  --stagger: 60ms;
+
+  --r-panel: 20px;
+  --r-card: 12px;
+  --r-pill: 999px;
+  --gutter: clamp(16px, 5vw, 64px);
+  --section: clamp(6rem, 13vw, 11rem);
+
+  color-scheme: light;
+}
+
+[data-theme='dark'] {
+  --bg: #071d25;
+  --bg-elev: #0c2c37;
+  --bg-sunk: #05161c;
+  --text: #efe6df;
+  --text-strong: #fbf6f1;
+  --muted: #a9b3b1;
+  --accent: #cab5a7;
+  --accent-strong: #e4d4c8;
+  --accent-contrast: #071d25;
+  --line: rgba(202, 181, 167, 0.16);
+  --glow: rgba(202, 181, 167, 0.22);
+  --ok: #6cc7a1;
+  --warn: #e5b866;
+  --alert: #e88676;
+  --muted-sunk: #a9b3b1;
+  --line-strong: rgba(202, 181, 167, 0.36);
+  color-scheme: dark;
+}

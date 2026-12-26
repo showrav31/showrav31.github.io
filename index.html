@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Showrav Deb Chowdhury — Software, AI automation &amp; data</title>
+    <meta
+      name="description"
+      content="M.Sc. IT candidate in Edmonton with experience in software engineering, AI-powered automation and data analytics. Available full-time January 2027."
+    />
+    <meta name="author" content="Showrav Deb Chowdhury" />
+    <meta name="theme-color" content="#f5efea" />
+    <link rel="canonical" href="https://showrav31.github.io/" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://showrav31.github.io/" />
+    <meta
+      property="og:title"
+      content="Showrav Deb Chowdhury — Software, AI automation &amp; data"
+    />
+    <meta
+      property="og:description"
+      content="Software, AI automation &amp; data — built to stay accurate. Based in Edmonton, Alberta."
+    />
+    <meta property="og:image" content="https://showrav31.github.io/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Showrav Deb Chowdhury, on a sand and forest split panel"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Showrav Deb Chowdhury — Software, AI automation &amp; data"
+    />
+    <meta
+      name="twitter:description"
+      content="Software, AI automation &amp; data — built to stay accurate. Based in Edmonton, Alberta."
+    />
+    <meta name="twitter:image" content="https://showrav31.github.io/og-image.png" />
+    <!--preload-->
+    <script>
+      // Runs before first paint: theme, animation gate and the first-visit intro.
+      ;(function () {
+        var root = document.documentElement
+        var theme = null
+        try {
+          theme = localStorage.getItem('theme')
+        } catch (e) {}
+        if (theme !== 'light' && theme !== 'dark')
+          theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+        root.dataset.theme = theme
+        root.classList.add('js')
+        if (!matchMedia('(prefers-reduced-motion: reduce)').matches && !location.hash) {
+          var seen = true
+          try {
+            seen = sessionStorage.getItem('intro')
+            sessionStorage.setItem('intro', '1')
+          } catch (e) {}
+          if (!seen) root.classList.add('intro')
+        }
+        // If the app never starts, drop the gate so nothing stays hidden.
+        setTimeout(function () {
+          if (!window.__ready) root.classList.remove('js', 'intro')
+        }, 8000)
+      })()
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Showrav Deb Chowdhury",
+        "jobTitle": "Software, AI & Data Engineer",
+        "url": "https://showrav31.github.io/",
+        "image": "https://showrav31.github.io/og-image.png",
+        "email": "mailto:showravdeb31@gmail.com",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Edmonton",
+          "addressRegion": "AB",
+          "addressCountry": "CA"
+        },
+        "alumniOf": [
+          { "@type": "CollegeOrUniversity", "name": "Concordia University of Edmonton" },
+          { "@type": "CollegeOrUniversity", "name": "Leading University" }
+        ],
+        "sameAs": [
+          "https://www.linkedin.com/in/showrav-deb-chowdhury-2334053a1",
+          "https://github.com/showrav31"
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"><!--app--></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

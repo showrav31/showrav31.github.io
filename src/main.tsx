@@ -1,0 +1,13 @@
+import { createRoot, hydrateRoot } from 'react-dom/client'
+import App from './App'
+import './styles/index.css'
+
+declare global {
+  interface Window {
+    __ready?: boolean
+  }
+}
+
+const root = document.getElementById('root')!
+if (root.firstElementChild) hydrateRoot(root, <App />)
+else createRoot(root).render(<App />)

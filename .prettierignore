@@ -1,0 +1,4 @@
+dist
+.ssr
+package-lock.json
+src/data/monogram.ts
